@@ -1,0 +1,7 @@
+{
+  "clearance_levels": {"low": 1, "medium": 2, "high": 3},
+  "policies": [
+    {"name":"Internal department access", "employment_types":["employee"], "actions":["read"], "sensitivities":["medium","high"], "same_department":true, "start_hour":9, "end_hour":18},
+    {"name":"Public analytics access", "employment_types":["employee","partner"], "actions":["read"], "sensitivities":["low"], "same_department":false, "start_hour":0, "end_hour":24}
+  ]
+}

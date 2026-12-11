@@ -1,0 +1,5 @@
+[
+  {"user_id":"alice","name":"Alice","department":"Finance","tenant":"Company A","clearance":"high","employment_type":"employee"},
+  {"user_id":"bob","name":"Bob","department":"Sales","tenant":"Company B","clearance":"medium","employment_type":"employee"},
+  {"user_id":"charlie","name":"Charlie","department":"Partner","tenant":"Company A","clearance":"low","employment_type":"partner"}
+]
